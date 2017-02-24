@@ -8,6 +8,47 @@ Users will be able to manage their digital currency investments from an online p
 
 At accounting time, each account will have timestamped, mark to market records of each trade on a [GitGuild](http://gitguild.com) blockchain. This creates a perfect, impossible to fake or modify accounting record.
 
+### Automated Trading
+
+The Trade Guild's main feature set is automated trading of digital currency tokens. A number of exchanges, tokens and strategies are supported to fit our diverse user base. Strategies we will launch with are as follows.
+
+| Name | Risk profile* | Description |
+|------|------|-------------|
+| Cost averaging | Simple | Accumulate or close a position gradually by making regular trades. |
+| Market making | Moderate | Place bid and ask limit orders both priced aggressively. The goal is for both to fill, netting the difference between them. 
+| Business Hedging | Moderate | Hedge your business activities by telling the bot what market exposure your business has created. I.e. you received 1 BTC in payment, so the bot will sell 1 BTC. |
+| Arbitrage | Moderate | Buy an asset low on one orderbook while selling it high on another. Ideally this happens at the same time. |
+| Multi-step Arbitrage | High | Like arbitrage, but involving 3 or more orderbooks instead of 2. |
+| Trend follower | High | Using pseudo-[Bayesian inference](https://en.wikipedia.org/wiki/Bayesian_inference), assume breakout trends will continue, and trade along the trend. I.e. buy when the price is rising, sell when it is falling. |
+| Configurable Levels | High | Set price levels on a daily basis, which correspond to buying and selling plans. |
+
+\* Risk profile does not promise any returns, and is not financial advice. It is an indicator of net exposure for applying that strategy, i.e. size and number of trades open on a given day.
+
+##### Exchanges
+
+The Trade Guild will support trading the following digital currency exchanges.
+
+[Bitfinex](https://bitfinex.com) The highest volume USD exchange. Offers up to 3x margin on a number of tokens.
+[Kraken](https://kraken.com) The highest volume EUR exchange. Offers up to 3x margin on a number of tokens.
+[Poloniex](https://poloniex.com) The highest volume altcoin exchange. Offers up to 5x margin on a number of tokens.
+[Bitmex](https://www.bitmex.com/register/I20ONy) merchantile exchange. Offers up to 100x margin on derivatives, i.e. futures or swaps.
+
+##### Tokens
+
+The Trade Guild will support trading the following digital currency tokens.
+
+
+| Token | Type | Exchange(s) |
+|-------|------|-------------|
+| Bitcoin | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
+| Dash | Proof of Work | Poloniex, Bitmex |
+| Litecoin | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
+| Ethereum | Proof of Work going to Proof of Stake | Bitfinex, Kraken, Poloniex, Bitmex |
+| Ethereum Classic | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
+| ZCash | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
+| Monero | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
+| Augur | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
+
 ### Fees
 
 ##### Trading Accounts
