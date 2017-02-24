@@ -114,7 +114,7 @@ The Trade Guild will offer a multi-signature vault service for long term fund st
 | 3          | Cold storage | Trade Guild admin 1 |
 | 4          | Cold storage | Trade Guild admin 2 |  
 
-Normal withdrawals will require the user to sign with key #1, which can be done from with their username and password. Then two Trade Guild admins will each manually sign the withdrawal during their daily signing session at 10 PM (22:00) UTC. This laborious process ensure numerous manual and offline checks, protecting funds from traditional hacking methods.
+Normal withdrawals will require the user to sign with key #1, which can be done from with their username and password. Then two Trade Guild admins will each manually sign the withdrawal during their daily signing session at 10 PM (22:00) UTC. This laborious process ensures numerous manual and offline checks, protecting funds from traditional hacking methods.
   
 To steal funds from the Vault, and attacker would need to compromise both of the user's keys, and one of the administrator's cold storage wallets. Similarly, if something unforeseen happens to one of the admins, users can still access their funds, until the admin recovery/replacement plan can be implemented using cold storage key backups.  
 
