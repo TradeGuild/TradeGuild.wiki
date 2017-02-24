@@ -28,10 +28,10 @@ The Trade Guild's main feature set is automated trading of digital currency toke
 
 The Trade Guild will support trading the following digital currency exchanges.
 
-[Bitfinex](https://bitfinex.com) The highest volume USD exchange. Offers up to 3x margin on a number of tokens.
-[Kraken](https://kraken.com) The highest volume EUR exchange. Offers up to 3x margin on a number of tokens.
-[Poloniex](https://poloniex.com) The highest volume altcoin exchange. Offers up to 5x margin on a number of tokens.
-[Bitmex](https://www.bitmex.com/register/I20ONy) merchantile exchange. Offers up to 100x margin on derivatives, i.e. futures or swaps.
++ [Bitfinex](https://bitfinex.com) The highest volume USD exchange. Offers up to 3x margin on a number of tokens.
++ [Kraken](https://kraken.com) The highest volume EUR exchange. Offers up to 3x margin on a number of tokens.
++ [Poloniex](https://poloniex.com) The highest volume altcoin exchange. Offers up to 5x margin on a number of tokens.
++ [Bitmex](https://www.bitmex.com/register/I20ONy) merchantile exchange. Offers up to 100x margin on derivatives, i.e. futures or swaps.
 
 ##### Tokens
 
@@ -47,7 +47,7 @@ The Trade Guild will support trading the following digital currency tokens.
 | Ethereum Classic | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
 | ZCash | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
 | Monero | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
-| Augur | Proof of Work | Bitfinex, Kraken, Poloniex, Bitmex |
+| Augur | Proof of Stake | Bitfinex, Kraken, Poloniex, Bitmex |
 
 ### Fees
 
@@ -83,8 +83,8 @@ In addition to standard plans and trade bots, users may request additional consu
 
 | Fee Type | Amount | Description |
 |-------------|--------|------------|
-| Open source bot dev. | $10,000 | Our expert developers will work with you to distill and automate your desired trading algorithm, to be released under an MIT license. |
-| Proprietary bot dev. | $25,000 | Our expert developers will work with you to distill and automate your desired trading algorithm, and you keep the intellectual property. |
+| Open source bot dev. | $10,000 | Our expert developers will work with you to distil and automate your desired trading algorithm, to be released under an MIT license. |
+| Proprietary bot dev. | $25,000 | Our expert developers will work with you to distil and automate your desired trading algorithm, and you keep the intellectual property. |
 | Consultation  | $100/h   | Consult with one of our digital currency experts via video conference. |
 
 ##### Referral
@@ -120,7 +120,7 @@ To steal funds from the Vault, and attacker would need to compromise both of the
 
 ##### Privacy
 
-For all "public" plans, all trades are published under a psuedonym. This is both easier and cheaper to host, as well as proof of performance. The psuedonyms will be SHA256 hashes of usernames. This ensures that no one in the public will be able to derive the username from the psuedonym (SHA256 hashes are one directional), while allowing users to audit their trading activity from the public blockchain.  
+For all "public" plans, all trades are published under a pseudonym. This is both easier and cheaper to host, as well as proof of performance. The pseudonyms will be SHA256 hashes of usernames. This ensures that no one in the public will be able to derive the username from the pseudonym (SHA256 hashes are one directional), while allowing users to audit their trading activity from the public blockchain.  
 
 ### Technical Details
 
